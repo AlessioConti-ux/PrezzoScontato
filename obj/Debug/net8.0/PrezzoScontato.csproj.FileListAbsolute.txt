@@ -1,0 +1,14 @@
+C:\Users\conti.alessio\Desktop\flowgorithm\PrezzoScontato\PrezzoScontato\bin\Debug\net8.0\PrezzoScontato.exe
+C:\Users\conti.alessio\Desktop\flowgorithm\PrezzoScontato\PrezzoScontato\bin\Debug\net8.0\PrezzoScontato.deps.json
+C:\Users\conti.alessio\Desktop\flowgorithm\PrezzoScontato\PrezzoScontato\bin\Debug\net8.0\PrezzoScontato.runtimeconfig.json
+C:\Users\conti.alessio\Desktop\flowgorithm\PrezzoScontato\PrezzoScontato\bin\Debug\net8.0\PrezzoScontato.dll
+C:\Users\conti.alessio\Desktop\flowgorithm\PrezzoScontato\PrezzoScontato\bin\Debug\net8.0\PrezzoScontato.pdb
+C:\Users\conti.alessio\Desktop\flowgorithm\PrezzoScontato\PrezzoScontato\obj\Debug\net8.0\PrezzoScontato.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\conti.alessio\Desktop\flowgorithm\PrezzoScontato\PrezzoScontato\obj\Debug\net8.0\PrezzoScontato.AssemblyInfoInputs.cache
+C:\Users\conti.alessio\Desktop\flowgorithm\PrezzoScontato\PrezzoScontato\obj\Debug\net8.0\PrezzoScontato.AssemblyInfo.cs
+C:\Users\conti.alessio\Desktop\flowgorithm\PrezzoScontato\PrezzoScontato\obj\Debug\net8.0\PrezzoScontato.csproj.CoreCompileInputs.cache
+C:\Users\conti.alessio\Desktop\flowgorithm\PrezzoScontato\PrezzoScontato\obj\Debug\net8.0\PrezzoScontato.dll
+C:\Users\conti.alessio\Desktop\flowgorithm\PrezzoScontato\PrezzoScontato\obj\Debug\net8.0\refint\PrezzoScontato.dll
+C:\Users\conti.alessio\Desktop\flowgorithm\PrezzoScontato\PrezzoScontato\obj\Debug\net8.0\PrezzoScontato.pdb
+C:\Users\conti.alessio\Desktop\flowgorithm\PrezzoScontato\PrezzoScontato\obj\Debug\net8.0\PrezzoScontato.genruntimeconfig.cache
+C:\Users\conti.alessio\Desktop\flowgorithm\PrezzoScontato\PrezzoScontato\obj\Debug\net8.0\ref\PrezzoScontato.dll
